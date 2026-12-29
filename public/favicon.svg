@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#133A4D"/>
+      <stop offset="100%" stop-color="#1B7C92"/>
+    </linearGradient>
+    <linearGradient id="arm" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFF6E6"/>
+      <stop offset="100%" stop-color="#D7F3F7"/>
+    </linearGradient>
+  </defs>
+  <!-- Warm sand outer badge with crisp technical border -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)"/>
+  <rect x="5" y="5" width="54" height="54" rx="11" fill="none" stroke="#62D4E4" stroke-opacity="0.35" stroke-width="1.4"/>
+  <!-- LiDAR concentric sweep arcs at top-right -->
+  <path d="M 38 14 A 14 14 0 0 1 52 28" fill="none" stroke="#F6A641" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 41 19 A 9 9 0 0 1 49 27" fill="none" stroke="#F6A641" stroke-opacity="0.72" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="44" cy="24" r="2.2" fill="#F6A641"/>
+  <!-- Robot chassis base & omni wheels -->
+  <rect x="13" y="47" width="32" height="6.5" rx="2.5" fill="#FFF6E6"/>
+  <circle cx="19" cy="54.5" r="3.2" fill="#F6A641" stroke="#133A4D" stroke-width="1.2"/>
+  <circle cx="39" cy="54.5" r="3.2" fill="#F6A641" stroke="#133A4D" stroke-width="1.2"/>
+  <!-- Articulated robotic arm links -->
+  <line x1="25" y1="47" x2="19" y2="32" stroke="url(#arm)" stroke-width="5.2" stroke-linecap="round"/>
+  <line x1="19" y1="32" x2="36" y2="22" stroke="url(#arm)" stroke-width="4.6" stroke-linecap="round"/>
+  <!-- End-effector parallel gripper -->
+  <path d="M 36 22 L 43 17 M 36 22 L 45 25" stroke="#62D4E4" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Servo joints -->
+  <circle cx="25" cy="47" r="4" fill="#133A4D" stroke="#F6A641" stroke-width="2.2"/>
+  <circle cx="19" cy="32" r="4.2" fill="#133A4D" stroke="#62D4E4" stroke-width="2.2"/>
+  <circle cx="36" cy="22" r="3.4" fill="#133A4D" stroke="#FFF6E6" stroke-width="2"/>
+  <!-- Status telemetry LEDs -->
+  <circle cx="51" cy="49" r="2" fill="#5CE1A6"/>
+  <circle cx="51" cy="42" r="2" fill="#62D4E4"/>
+</svg>
