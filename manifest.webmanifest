@@ -1,0 +1,28 @@
+{
+  "name": "机器人竞赛工作台 · Robotics Contest Studio",
+  "short_name": "机器人竞赛",
+  "description": "广工白名单机器人赛事、白名单外高含金量赛事与哈工大重点赛事 2027 全年报名时间轴、精力能力评估与全栈备赛工作台",
+  "start_url": "/robotics-contest-studio/",
+  "scope": "/robotics-contest-studio/",
+  "display": "standalone",
+  "background_color": "#FFF6E6",
+  "theme_color": "#14829A",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/robotics-contest-studio/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/robotics-contest-studio/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/robotics-contest-studio/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

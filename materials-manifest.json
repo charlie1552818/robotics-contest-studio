@@ -1,0 +1,29 @@
+{
+  "totalFiles": 1,
+  "totalSizeMB": 2.19,
+  "pptSlidesIndexed": 40,
+  "textbookParagraphsIndexed": 57,
+  "syllabusLinesIndexed": 18,
+  "notesPagesIndexed": 32,
+  "deckCounts": {
+    "papers": 24,
+    "questions": 270
+  },
+  "files": [
+    {
+      "id": "mat-gdut-wl",
+      "category": "广工官方白名单原件",
+      "title": "《广东工业大学大学生竞赛级别细则》2025 修订版完整 PDF",
+      "fileName": "gdut-competition-whitelist-2025.pdf",
+      "urlPath": "materials/pdfs/gdut-competition-whitelist-2025.pdf",
+      "ext": ".pdf",
+      "sizeBytes": 2298769,
+      "sizeLabel": "2245 KB",
+      "chapterId": "all",
+      "indexed": true,
+      "note": "含全校 190 项学科竞赛定级表，特级 #6/#7、一级 #8/#10/#13/#15/#24/#31/#40/#43/#49/#51/#75/#78/#82 均可直接站内翻页核对",
+      "previewPdfUrl": "materials/pdfs/gdut-competition-whitelist-2025.pdf",
+      "pages": 32
+    }
+  ]
+}
